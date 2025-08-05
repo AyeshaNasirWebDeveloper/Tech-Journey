@@ -1,4 +1,3 @@
-```markdown
 # My Tech Journey - Personal Portfolio Website
 
 ![Project Screenshot](/public/image.png)
@@ -76,7 +75,7 @@ To personalize this portfolio:
 
 ## 🌐 Deployment
 
-Visit here: 
+Visit here: https://tech-journey-beta.vercel.app/
 
 ## 📄 License
 
@@ -91,4 +90,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 Made with ❤️ by [Ayesha Nasir] | [My Portfolio](https://kaleidoscopic-nougat-fe9e5e.netlify.app/)
-```
